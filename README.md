@@ -20,7 +20,7 @@ Local 21-joint hand tracking, dwell navigation, and Model Context Protocol (MCP)
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/vision-gesture-control.git
+git clone https://github.com/NullAITech/vision-gesture-control.git
 cd vision-gesture-control
 pip install -e .
 python3 server.py --port 8089
@@ -77,7 +77,7 @@ vision-gesture-control/
 
 ## License & Attribution
 
-MIT ([LICENSE](LICENSE)). Built by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30)) on the [NullAI Platform](https://nullai.tech). Repo: [1nc0gn30/vision-gesture-control](https://github.com/1nc0gn30/vision-gesture-control) · Studio: [zoth.nullai.tech](https://zoth.nullai.tech/tools/vision-gesture-control).
+MIT ([LICENSE](LICENSE)). Built by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30)) on the [NullAI Platform](https://nullai.tech). Repo: [1nc0gn30/vision-gesture-control](https://github.com/NullAITech/vision-gesture-control) · Studio: [zoth.tech](https://zoth.tech/tools/vision-gesture-control).
 
 ## Quick Start
 
